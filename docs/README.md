@@ -18,7 +18,7 @@ aliases:
 
 # Guard
 
-Guard by AppsCode is a [Kubernetes Webhook Authentication](https://kubernetes.io/docs/admin/authentication/#webhook-token-authentication) server. Using guard, you can log into your Kubernetes cluster using a Github or Google authentication token. Guard also sets authenticated user's groups to their Github teams or Google groups. This allows cluster administrators to setup RBAC rules based on membership in Github teams or Google groups.
+Guard by AppsCode is a [Kubernetes Webhook Authentication](https://kubernetes.io/docs/reference/access-authn-authz/authentication/#webhook-token-authentication) server. Using guard, you can log into your Kubernetes cluster using a Github or Google authentication token. Guard also sets authenticated user's groups to their Github teams or Google groups. This allows cluster administrators to setup RBAC rules based on membership in Github teams or Google groups.
 
 From here you can learn all about Guard's architecture and how to deploy and use Guard.
 
